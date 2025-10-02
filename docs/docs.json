@@ -19,9 +19,6 @@
       "languages": ["javascript"]
     }
   },
-  "banner":{
-    "content": "[On September 17th, Base Chain will begin enforcing a per-transaction gas cap. Read more here](/base-chain/network-information/block-building#per-transaction-gas-maximum)."
-  },
   "navigation": {
     "tabs": [
       {
@@ -207,11 +204,12 @@
             "group": "Framework Integrations",
             "pages": [
               {
-                "group": "Wagmi",
+                "group": "Wagmi/Viem",
                 "pages": [
                   "base-account/framework-integrations/wagmi/setup",
                   "base-account/framework-integrations/wagmi/sign-in-with-base",
                   "base-account/framework-integrations/wagmi/base-pay",
+                  "base-account/framework-integrations/wagmi/basenames",
                   "base-account/framework-integrations/wagmi/other-use-cases"
                 ]
               },
@@ -222,6 +220,7 @@
                   "base-account/framework-integrations/privy/sub-accounts"
                 ]
               },
+              "base-account/framework-integrations/cdp",
               "base-account/framework-integrations/nextjs-with-dynamic"
             ]
           },
@@ -365,9 +364,7 @@
             "pages": [
               "base-account/basenames/basenames-faq",
               "base-account/basenames/basename-transfer",
-              "base-account/basenames/basenames-onchainkit-tutorial",
-              "base-account/basenames/basenames-wagmi-tutorial"
-            ]
+              "base-account/basenames/basenames-onchainkit-tutorial"            ]
           },
           {
             "group": "Contribute",
@@ -402,7 +399,6 @@
           {
             "group": "Chat Agents",
             "pages": [
-              "base-app/agents/why-agents",
               "base-app/agents/chat-agents",
               "base-app/agents/building-quality-agents",
               "base-app/agents/getting-started",
@@ -411,7 +407,6 @@
               "base-app/agents/deeplinks",
               "base-app/agents/x402-agents",
               "base-app/agents/mini-apps-and-agents",
-              "base-app/agents/best-practices",
               "base-app/agents/getting-featured"
             ]
           }
@@ -423,8 +418,8 @@
           {
             "group": "Quickstart",
             "pages": [
-              "mini-apps/quickstart/create-new-miniapp",
               "mini-apps/quickstart/migrate-existing-apps",
+              "mini-apps/quickstart/create-new-miniapp",
               "mini-apps/quickstart/launch-checklist"
             ]
           },
@@ -435,18 +430,24 @@
             ]
           },
           {
-            "group": "Features",
+            "group": "Core Concepts",
             "pages": [
-              "mini-apps/features/overview",
-              "mini-apps/features/manifest",
-              "mini-apps/features/authentication",
-              "mini-apps/features/context",
-              "mini-apps/features/embeds-and-previews",
-              "mini-apps/features/search-and-discovery",
-              "mini-apps/features/sharing-and-social-graph",
-              "mini-apps/features/notifications",
-              "mini-apps/features/wallet",
-              "mini-apps/features/links"
+              "mini-apps/core-concepts/manifest",
+              "mini-apps/core-concepts/context",
+              "mini-apps/core-concepts/embeds-and-previews",
+              "mini-apps/core-concepts/base-account",
+              "mini-apps/core-concepts/notifications",
+              "mini-apps/core-concepts/authentication"
+            ]
+          },
+          {
+            "group": "Technical Guides",
+            "pages": [
+              "mini-apps/technical-guides/data-driven-growth",
+              "mini-apps/technical-guides/search-and-discovery",
+              "mini-apps/technical-guides/sharing-and-social-graph",
+              "mini-apps/technical-guides/links",
+              "mini-apps/technical-guides/sign-manifest"
             ]
           },
           {
@@ -474,7 +475,7 @@
               "mini-apps/overview",
               "mini-apps/growth/optimize-onboarding",
               "mini-apps/growth/build-viral-mini-apps",
-              "mini-apps/growth/data-driven-growth",
+             
               "mini-apps/growth/rewards"
             ]
           },
@@ -1500,6 +1501,50 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/mini-apps/overview",
+      "destination": "/mini-apps/quickstart/create-new-miniapp"
+    },
+    {
+      "source": "/mini-apps/features/wallet",
+      "destination": "/mini-apps/core-concepts/base-account"
+    },
+    {
+      "source": "/mini-apps/growth/data-driven-growth",
+      "destination": "/mini-apps/technical-guides/data-driven-growth"
+    },
+    {
+      "source": "/mini-apps/features/links",
+      "destination": "/mini-apps/technical-guides/links"
+    },
+    {
+      "source": "/mini-apps/features/search-and-discovery",
+      "destination": "/mini-apps/technical-guides/search-and-discovery"
+    },
+    {
+      "source": "/mini-apps/features/sharing-and-social-graph",
+      "destination": "/mini-apps/technical-guides/sharing-and-social-graph"
+    },
+    {
+      "source": "/mini-apps/features/sign-manifest",
+      "destination": "/mini-apps/technical-guides/sign-manifest"
+    },
+    {
+      "source": "/mini-apps/features/manifest",
+      "destination": "/mini-apps/core-concepts/manifest"
+    },
+    {
+      "source": "/mini-apps/features/authentication",
+      "destination": "/mini-apps/core-concepts/authentication"
+    },
+    {
+      "source": "/mini-apps/features/context",
+      "destination": "/mini-apps/core-concepts/context"
+    },
+    {
+      "source": "/mini-apps/features/notifications",
+      "destination": "/mini-apps/core-concepts/notifications"
+    },
     {
       "source": "/privacy-policy-2025",
       "destination": "/privacy-policy"
@@ -2610,19 +2655,27 @@
     },
     {
       "source": "/base-app/miniapps/existing-app-integration",
-      "destination": "/mini-apps/quickstart/existing-apps/install"
+      "destination": "/mini-apps/quickstart/migrate-existing-apps"
     },
     {
       "source": "/base-app/build-with-minikit/existing-app-integration",
-      "destination": "/mini-apps/quickstart/existing-apps/install"
+      "destination": "/mini-apps/quickstart/migrate-existing-apps"
     },
     {
       "source": "/base-app/miniapps/quickstart",
-      "destination": "/mini-apps/quickstart/new-apps/install"
+      "destination": "/mini-apps/quickstart/create-new-miniapp"
     },
     {
       "source": "/base-app/build-with-minikit/quickstart",
-      "destination": "/mini-apps/quickstart/new-apps/install"
+      "destination": "/mini-apps/quickstart/create-new-miniapp"
+    },
+    {
+      "source": "/mini-apps/quickstart/existing-apps/:slug*",
+      "destination": "/mini-apps/quickstart/migrate-existing-apps"
+    },
+    {
+      "source": "/mini-apps/quickstart/new-apps/:slug*",
+      "destination": "/mini-apps/quickstart/create-new-miniapp"
     },
     {
       "source": "/base-app/miniapps/mini-apps",
