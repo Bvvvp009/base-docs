@@ -472,7 +472,7 @@
           {
             "group": "Growth Playbook",
             "pages": [
-              "mini-apps/overview",
+              "mini-apps/introduction/overview",
               "mini-apps/growth/optimize-onboarding",
               "mini-apps/growth/build-viral-mini-apps",
              
@@ -2728,6 +2728,10 @@
     {
       "source": "/mini-apps/design-ux/best-practices",
       "destination": "/mini-apps/design-ux/onchain-ux"
+    },
+    {
+      "source": "/mini-apps/design-ux/design-patterns",
+      "destination": "/mini-apps/design-ux/foundations/app-icon"
     },
     {
       "source": "/mini-apps/design-ux/onchainkit",
